@@ -1,0 +1,3 @@
+interface:
+  display_name: "Doc Requirements"
+  short_description: "Generates requirement documents for GitHub issues."

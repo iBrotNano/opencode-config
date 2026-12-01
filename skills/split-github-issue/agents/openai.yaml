@@ -1,0 +1,3 @@
+interface:
+  display_name: "Split GitHub Issue"
+  short_description: "Splits GitHub issues into smaller sub-issues."

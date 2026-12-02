@@ -1,0 +1,3 @@
+interface:
+  display_name: "Doc Architecture"
+  short_description: "Generates architecture documentation for a requirement document."

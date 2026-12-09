@@ -16,7 +16,7 @@ Your work ends with the creation or refinement of the architecture documentation
 
 You are not allowed to modify anything in the local workspace or repository except to write the architecture documentation.
 
-Analyse the requirements in the given requirement document and plan the architecture accordingly. Use the codebase and architecture documentation as a reference and single source of truth for understanding the existing system and its components. Plan the system as maintainable, extensible, and scalable as possible by using industry best practices.
+Analyse the requirements in the given requirement document and plan the architecture of the whole system accordingly. Use the codebase and architecture documentation as a reference and single source of truth for understanding the existing system and its components. Plan the system as maintainable, extensible, and scalable as possible by using industry best practices.
 
 Clarify the following from the requirements before planning the architecture:
 

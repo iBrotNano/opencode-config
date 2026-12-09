@@ -38,7 +38,10 @@ Create final architecture documents under docs/architecture/. The folder structu
 │       ├── 09-architecture-decisions/
 │       │   ├── 0001-event-sourced-orders.md
 │       │   └── 0002-postgres-for-write-model.md
-│       ├── 10-quality-requirements.md
+│       ├── 10-quality-requirements/
+│       │   └── general.md
+│       ├── 10-quality-requirements/
+│       │   └── general.md
 │       ├── 11-risk-and-technical-debt.md
 │       └── 12-glossary.md
 └── src/
@@ -47,3 +50,13 @@ Create final architecture documents under docs/architecture/. The folder structu
 Create the folders and files lazily, only when needed.
 
 Update existing documents under docs/architecture/ as the architecture evolves. Ensure that all diagrams and models remain consistent with the current state of the system.
+
+Don't use issue specific formulations. New architecture decisions and updates should be documented in a general and reusable manner.
+
+**Bad:** 
+- "We decided to use Postgres for the write model because issue #123 required it."
+- "We added an event-sourced order system due to issue #456."
+
+**Good:** 
+- "The write model uses Postgres to ensure reliable and consistent data storage."
+- "The order system is designed using event sourcing to capture all state changes as events."

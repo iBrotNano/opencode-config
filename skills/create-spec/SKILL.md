@@ -2,6 +2,7 @@
 name: create-spec
 description: "Turn an issue, it's requirements and architecture into a spec."
 disable-model-invocation: true
+argument-hint: <issue-id> <requirement-file>
 ---
 
 This skill takes an issue, its requirements and architecture and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know.

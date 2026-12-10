@@ -1,6 +1,7 @@
 ---
 name: bdd
 description: Create and run behavior-driven tests from issue acceptance criteria, requirements, specifications, and quality requirements.
+argument-hint: <issue-id> <requirement-file> <spec-file> <quality-requirement-file>
 ---
 
 # Behavior-Driven Development

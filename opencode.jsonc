@@ -15,16 +15,18 @@
             }
         }
     },
+    "policies": [
+        {
+            "action": "tool.use",
+            "resource": "shell:git push *",
+            "effect": "deny"
+        },
+    ],
     "permissions": [
         {
             "action": "shell",
             "resource": "*",
             "effect": "allow"
-        },
-        {
-            "action": "shell",
-            "resource": "git push *",
-            "effect": "deny"
         },
         {
             "action": "external_directory",

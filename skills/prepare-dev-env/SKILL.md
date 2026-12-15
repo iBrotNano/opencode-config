@@ -17,7 +17,7 @@ main --> feature/#1 --> feature/#2
 
 Checkout the branch locally after creating it. Link the remote branch to the issue on GitHub.
 
-Analyse the GitHub issue and prepare a note document in the `docs/current-dev/#1-notes.md` for tracking the development tasks related to the issue. The document has the format [NOTE-TEMPLATE.md](./NOTE-TEMPLATE.md).
+Analyse the GitHub issue and prepare a note document in the `docs/current-dev/#<issue-id>-notes.md` for tracking the development tasks related to the issue. The document has the format [NOTE-TEMPLATE.md](./NOTE-TEMPLATE.md).
 
 Add the link to the GitHub issue in the note document for reference at the placeholder <link-to-issue>.
 
@@ -29,5 +29,5 @@ Never do anything except the explicitly defined steps.
 
 - A feature or bugfix branch is created remotely on GitHub and checked out locally.
 - The remote branch is linked to the issue on GitHub.
-- A note document is prepared in `docs/current-dev/#1-notes.md` with the format [NOTE-TEMPLATE.md](./NOTE-TEMPLATE.md).
+- A note document is prepared in `docs/current-dev/#<issue-id>-notes.md` with the format [NOTE-TEMPLATE.md](./NOTE-TEMPLATE.md).
 - The link to the GitHub issue is added in the note document at the placeholder <link-to-issue>.

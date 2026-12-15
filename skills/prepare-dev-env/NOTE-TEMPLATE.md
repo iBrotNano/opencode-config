@@ -7,8 +7,8 @@
 
 ### :clipboard: TODOs
 
-- [ ] `/prepare`
-- [ ] `/do-requirement-engineering`
+- [ ] `/prepare <issue-id> <parent-id>?`
+- [ ] `/do-requirement-engineering <issue-id>`
 - [ ] `/split-issue`
 - [ ] `/design-architecture`
 - [ ] `/create-spec`

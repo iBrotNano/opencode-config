@@ -20,6 +20,10 @@ What is explicitly excluded from the change.
 
 - [ ] Given <context>, when <action>, then <expected outcome>.
 
+## Definition of Done
+
+What constitutes the completion of the change, including any criteria that must be met for the change to be considered done.
+
 ## Dependencies
 
 Dependencies on other issues, systems, or components required for this change.

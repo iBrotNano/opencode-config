@@ -1,6 +1,7 @@
 ---
 name: split-github-issue
 description: Splits a GitHub issue into smaller sub-issues for further processing.
+argument-hint: <issue-id> <requirements document>
 ---
 
 # Split GitHub Issue

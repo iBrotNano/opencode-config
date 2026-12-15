@@ -40,11 +40,12 @@
         },
     ],
     "mcpServers": {
-        "ableton": {
+        "AbletonMCP": {
             "command": "uvx",
             "args": [
                 "mcp-server-ableton-live@2.0.1"
-            ]
+            ],
+            "transport": "stdio"
         }
     }
 }

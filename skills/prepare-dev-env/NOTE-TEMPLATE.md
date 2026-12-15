@@ -7,12 +7,20 @@
 
 ### :clipboard: TODOs
 
+#### Design
+
 - [ ] `/prepare <issue-id> <parent-id>?`
 - [ ] `/do-requirement-engineering <issue-id>`
-- [ ] `/split-issue`
-- [ ] `/design-architecture`
+- [ ] `/split-issue <issue-id> <requirements document>`
+- [ ] `/design-architecture <issue-id> <requirement-file>`
 - [ ] `/create-spec`
+
+#### Dissection
+
 - [ ] `/define-bdd-tests`
+
+#### Implementation
+
 - [ ] Update the dependencies
 - [ ] Document the updated dependencies in CHANGELOG.md
 - [ ] `/implement`

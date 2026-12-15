@@ -38,10 +38,7 @@ Create final architecture documents under docs/architecture/. The folder structu
 │       ├── 09-architecture-decisions/
 │       │   ├── 0001-event-sourced-orders.md
 │       │   └── 0002-postgres-for-write-model.md
-│       ├── 10-quality-requirements/
-│       │   └── general.md
-│       ├── 10-quality-requirements/
-│       │   └── general.md
+│       ├── 10-quality-requirements.md
 │       ├── 11-risk-and-technical-debt.md
 │       └── 12-glossary.md
 └── src/

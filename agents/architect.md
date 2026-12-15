@@ -6,6 +6,9 @@ permissions:
     resource: "*"
     effect: allow
   - action: edit
+    resource: "*"
+    effect: deny
+  - action: edit
     resource: "docs/*"
     effect: allow
 ---

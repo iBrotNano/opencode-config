@@ -39,4 +39,12 @@
             "effect": "allow"
         },
     ],
+    "mcpServers": {
+        "ableton": {
+            "command": "uvx",
+            "args": [
+                "mcp-server-ableton-live@2.0.1"
+            ]
+        }
+    }
 }

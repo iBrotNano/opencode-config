@@ -9,6 +9,7 @@
 
 - [ ] `/prepare`
 - [ ] `/do-requirement-engineering`
+- [ ] `/split-issue`
 - [ ] `/design-architecture`
 - [ ] `/create-spec`
 - [ ] `/define-bdd-tests`

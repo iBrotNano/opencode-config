@@ -1,7 +1,8 @@
 ---
-description: Plan and implement tests.
+description: Plan gherkin-style tests.
 agent: tester
 subagent: true
+argument-hint: <issue-id> <requirement-file> <spec-file> <quality-requirement-file>
 ---
 
-Plan and implement tests for $ARGUMENTS
+Plan gherkin-style tests for $ARGUMENTS

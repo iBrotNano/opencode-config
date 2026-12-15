@@ -25,25 +25,43 @@ tests
         └── test_file.py
 ```
 
-If there are any manual tests to be done, document them clearly with steps to reproduce, expected outcomes, and any prerequisites in tabular form at `tests/manual.md`. Use the <issue-id> as a headline to group the tests. Give every Test an identifier composed of a prefix `TC`, followed by the <issue-id> and a sequential number, e.g., `TC-<issue-id>-1`, `TC-<issue-id>-2`, etc.
+If there are any manual tests to be done, document them clearly with steps to reproduce, expected outcomes, and any prerequisites in tabular form at `tests/manual/<feature-name>.md`. Give every Test an identifier composed of a prefix `TC`, followed by the <issue-id> and a sequential number, e.g., `TC-<issue-id>-1`, `TC-<issue-id>-2`, etc.
+
+## Test portfolio
+
+A **seam** is a public boundary where behavior can be observed without reaching into internals. Choose the test level based on the behavior and risk, not the number of classes or methods.
+
+Use this default balance:
+
+- **Many unit tests** for business rules, calculations, domain models, algorithms, and edge cases. Keep them focused, deterministic, and fast; exercise the behavior through the smallest useful public interface.
+- **Few integration/seam tests** for APIs, databases, messaging, and external systems. Use them to verify important contracts and that components work across those boundaries; avoid repeating cases already covered thoroughly by unit tests.
+- **As few tests as practical** for internal collaboration, helper classes, and trivial wiring. Add a test only when that code has meaningful behavior or a risk that is not covered at a more valuable level.
+
+For work with several components or unclear boundaries, identify the few important seams and agree their scope with the user before adding integration tests. Routine unit tests for clear domain behavior do not need this extra approval.
+
+## Seams: where integration tests go
+
+A seam is the public boundary used to verify behavior across components. Typical integration seams include API endpoints, database access, message handlers, and adapters to external systems. State what each proposed seam catches and what it does not; test the contract and observable result rather than internal calls.
+
+When the shape of an interface is itself in question (how deep the module is, where the seam belongs, what the interface should expose), consult the Skill @codebase-design for the vocabulary. It is the shared source of the module, interface, depth, seam, adapter, leverage and locality terms.
 
 ## What a good test is
 
 Tests verify behavior through public interfaces, not implementation details. Code can change entirely; tests shouldn't. A good test reads like a specification: "user can checkout with valid cart" tells you exactly what capability exists, and it survives refactors because it doesn't care about internal structure.
 
+For each behavior, don't go the happy path only. Cover relevant edge cases at the most useful level, usually with unit tests for domain logic and boundary tests for integration-specific behavior:
+
+- the normal case;
+- documented boundaries and limit values;
+- expected error cases;
+- empty or missing data;
+- security or data-loss scenarios;
+- concurrency or repeated execution, when relevant;
+- invariants that should hold across a broad range of inputs.
+
+Prefer focused examples, parameterized tables, or property-based tests over duplicating the same behavior across many nearly identical test methods.
+
 See [tests.md](tests.md) for examples and [mocking.md](mocking.md) for mocking guidelines.
-
-## Seams: where tests go
-
-A **seam** is the public boundary you test at: the interface where you observe behavior without reaching inside. Tests live at seams, never against internals.
-
-**Test only at pre-agreed seams.** Before writing any test, write down the seams under test and confirm them with the user. No test is written at an unconfirmed seam. You can't test everything, so agreeing the seams up front is how testing effort lands on the critical paths and complex logic instead of every edge case.
-
-Ask: "What's the public interface, and which seams should we test?" Give each proposed seam a one-line note on what it catches and what it misses.
-
-If you agree on a seam, don't go the happy path only; test edge cases and failure scenarios as well.
-
-When the shape of that interface is itself in question (how deep the module is, where the seam belongs, what the interface should expose), call the Skill @codebase-design for the vocabulary. It is the shared source of the module, interface, depth, seam, adapter, leverage and locality terms, and it is a reference to consult, not a session to run.
 
 ## Anti-patterns
 

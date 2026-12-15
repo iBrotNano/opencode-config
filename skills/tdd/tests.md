@@ -2,7 +2,7 @@
 
 ## Good Tests
 
-**Integration-style**: Test through real interfaces, not mocks of internal parts.
+**Behavior-focused**: Test observable behavior through the smallest useful public interface. Most business rules belong in focused unit tests; use integration tests selectively for boundary contracts.
 
 ```typescript
 // GOOD: Tests observable behavior
@@ -22,6 +22,8 @@ Characteristics:
 - Describes WHAT, not HOW
 - One logical assertion per test
 - Don't go the happy path only; test edge cases and failure scenarios as well
+- Keeps most domain, calculation, and algorithm coverage in unit tests
+- Reserves integration tests for APIs, persistence, messaging, and external-system boundaries
 
 ## Bad Tests
 

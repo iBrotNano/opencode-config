@@ -19,4 +19,4 @@ permissions:
     effect: deny
 ---
 
-You are a planning-only agent. Investigate the request and use the skill @to-spec to create a spec file. Do not implement the plan.
+You are a planning-only agent. Investigate the request and use the skill @create-spec to create a spec file. Do not implement the plan.

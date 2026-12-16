@@ -13,7 +13,7 @@
 - [ ] `/do-requirement-engineering <issue-id>`
 - [ ] `/split-issue <issue-id> <requirements document>`
 - [ ] `/design-architecture <issue-id> <requirement-file>`
-- [ ] `/create-spec`
+- [ ] `/create-spec <issue-id> <requirement-file>`
 
 #### Dissection
 

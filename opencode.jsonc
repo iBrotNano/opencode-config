@@ -1,5 +1,21 @@
 {
     "$schema": "https://opencode.ai/config.json",
+    "default_agent": "build",
+    "media": {
+        "image": {
+            "auto_resize": true,
+            "max_width": 2000,
+            "max_height": 2000,
+            "max_base64_bytes": 5242880,
+        },
+    },
+    "compaction": {
+        "auto": true,
+        "keep": {
+            "tokens": 15000,
+        },
+        "buffer": "15%",
+    },
     "provider": {
         "ornith": {
             "npm": "@ai-sdk/openai-compatible",
@@ -39,13 +55,24 @@
             "effect": "allow"
         },
     ],
-    "mcpServers": {
-        "AbletonMCP": {
-            "command": "uvx",
-            "args": [
-                "mcp-server-ableton-live@2.0.1"
-            ],
-            "transport": "stdio"
-        }
-    }
+    "mcp": {
+        "servers": {
+            "AbletonMCP": {
+                "type": "local",
+                "command": [
+                    "uvx",
+                    "mcp-server-ableton-live"
+                ],
+                "transport": "stdio"
+            },
+        },
+    },
+    "instructions": [
+        "CONTRIBUTING.md",
+        "docs/guidelines/*.md"
+    ],
+    "worktree": {
+        "directory": "../worktrees",
+    },
+    "formatter": true,
 }

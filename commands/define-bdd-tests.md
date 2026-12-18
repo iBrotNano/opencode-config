@@ -5,4 +5,4 @@ subagent: true
 argument-hint: <issue-id> <requirement-file> <spec-file> <quality-requirement-file>
 ---
 
-Plan gherkin-style tests for $ARGUMENTS
+Plan tests for $ARGUMENTS

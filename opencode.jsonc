@@ -1,0 +1,78 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "default_agent": "build",
+    "media": {
+        "image": {
+            "auto_resize": true,
+            "max_width": 2000,
+            "max_height": 2000,
+            "max_base64_bytes": 5242880,
+        },
+    },
+    "compaction": {
+        "auto": true,
+        "keep": {
+            "tokens": 15000,
+        },
+        "buffer": "15%",
+    },
+    "provider": {
+        "ornith": {
+            "npm": "@ai-sdk/openai-compatible",
+            "name": "Ornith (local)",
+            "options": {
+                "baseURL": "http://127.0.0.1:13305/api/v1",
+                "apiKey": "EMPTY"
+            },
+            "models": {
+                "Ornith-1.5-9B-GGUF": {
+                    "name": "Ornith-1.5-9B-GGUF"
+                }
+            }
+        }
+    },
+    "policies": [
+        {
+            "action": "tool.use",
+            "resource": "shell:git push *",
+            "effect": "deny"
+        },
+    ],
+    "permissions": [
+        {
+            "action": "shell",
+            "resource": "*",
+            "effect": "allow"
+        },
+        {
+            "action": "external_directory",
+            "resource": "*",
+            "effect": "ask"
+        },
+        {
+            "action": "external_directory",
+            "resource": "~/.config/opencode/*",
+            "effect": "allow"
+        },
+    ],
+    "mcp": {
+        "servers": {
+            "AbletonMCP": {
+                "type": "local",
+                "command": [
+                    "uvx",
+                    "mcp-server-ableton-live"
+                ],
+                "transport": "stdio"
+            },
+        },
+    },
+    "instructions": [
+        "CONTRIBUTING.md",
+        "docs/guidelines/*.md"
+    ],
+    "worktree": {
+        "directory": "../worktrees",
+    },
+    "formatter": true,
+}

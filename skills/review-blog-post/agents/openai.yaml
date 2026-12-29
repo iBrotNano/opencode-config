@@ -1,0 +1,3 @@
+interface:
+  display_name: "Review Blog Post"
+  short_description: "Reviews a blog post and helps to improve it."

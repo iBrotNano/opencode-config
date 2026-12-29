@@ -1,6 +1,6 @@
 # Global Workflow
 
-This file coordinates the existing agents, commands, and skills. The role-specific agent instructions and the currently loaded skill remain authoritative for their respective tasks. Do not repeat their details here.
+This file coordinates the existing agents, commands, and skills. The role-specific agent instructions and the currently loaded skill remain authoritative for their respective tasks.
 
 ## Scope
 
@@ -30,8 +30,9 @@ Keep responsibilities separated:
 - `planner`: specification, without implementation
 - `tester`: test cases and executable tests
 - `programmer`: implementation and validation
-- `review`: review only
-- `documentation`: documentation only
+- `reviewer`: review only
+- `documenter`: documentation only
+- `owner`: coordinates the development
 
 When responsibility is unclear, ask early instead of implicitly combining multiple phases.
 
@@ -56,7 +57,7 @@ Use existing project conventions and the paths specified by the active skill. In
 
 Determine facts independently from the issue, repository, and documentation. Ask the user only for decisions that cannot be derived from those sources.
 
-Start a downstream phase only when the preceding phase has produced a usable artifact or an explicit deviation has been confirmed.
+Start a downstream phase only when the preceding phase has produced a usable artifact and the user confirms the start of the new phase (users should always have the chance to review the artifact first).
 
 For handoffs between agents, pass only the necessary context pointers: issue ID, relevant files, commits, and the exact goal. Do not copy existing content into the agent prompt when a pointer is sufficient.
 
